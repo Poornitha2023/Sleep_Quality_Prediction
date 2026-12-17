@@ -1,0 +1,11 @@
+SUPABASE_PROJECT_ID="fmdgvuezggabnvflsczz"
+SUPABASE_PUBLISHABLE_KEY="sb_publishable_rXu2tL_FtzvFEtr5LJq_ig_QY-_yBnE"
+SUPABASE_URL="https://fmdgvuezggabnvflsczz.supabase.co"
+VITE_SUPABASE_PROJECT_ID="fmdgvuezggabnvflsczz"
+VITE_SUPABASE_PUBLISHABLE_KEY="sb_publishable_rXu2tL_FtzvFEtr5LJq_ig_QY-_yBnE"
+VITE_SUPABASE_URL="https://fmdgvuezggabnvflsczz.supabase.co"
+
+# MongoDB connection string
+# For local MongoDB: mongodb://localhost:27017/sleep_prediction
+# For MongoDB Atlas: mongodb+srv://username:password@cluster.mongodb.net/sleep_prediction
+MONGODB_URI="mongodb://localhost:27017/sleep_prediction"

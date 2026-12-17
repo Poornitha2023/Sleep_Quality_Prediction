@@ -1,0 +1,7 @@
+# Sleep Quality Prediction
+
+> AI-powered sleep quality prediction from wearable-device activity data using Ensemble Learning and Temporal Fusion Transformer (TFT).
+
+## Pages
+
+- [/](/): Home — Research overview, model performance, live prediction demo, and contact links.
